@@ -1,0 +1,69 @@
+{
+  "current_user_id": "u1",
+
+  "users": [
+    { "user_id": "u1", "name": "You" },
+    { "user_id": "u2", "name": "Rahul" },
+    { "user_id": "u3", "name": "Aman" }
+  ],
+
+  "chats": [
+    {
+      "chat_id": "c1",
+      "is_group": false,
+      "participants": ["u1", "u2"],
+      "title": "Rahul",
+
+      "messages": [
+        {
+          "message_id": "m1",
+          "sender_id": "u1",
+          "text": "Hey Rahul 👋",
+          "type": "text",
+          "timestamp": 1734957000,
+          "status": "seen",
+          "is_deleted": false
+        },
+        {
+          "message_id": "m2",
+          "sender_id": "u2",
+          "text": "Hi! What's up?",
+          "type": "text",
+          "timestamp": 1734957600,
+          "status": "seen",
+          "is_deleted": false
+        }
+      ]
+    },
+
+    {
+      "chat_id": "c2",
+      "is_group": true,
+      "title": "Flutter Devs",
+      "participants": ["u1", "u2", "u3"],
+
+      "messages": [
+        {
+          "message_id": "m3",
+          "sender_id": "u3",
+          "sender_name": "Aman",
+          "text": "Please push code by evening",
+          "type": "text",
+          "timestamp": 1734958200,
+          "status": "delivered",
+          "is_deleted": false
+        },
+        {
+          "message_id": "m4",
+          "sender_id": "u1",
+          "sender_name": "You",
+          "text": "Sure 👍",
+          "type": "text",
+          "timestamp": 1734958600,
+          "status": "sent",
+          "is_deleted": false
+        }
+      ]
+    }
+  ]
+}
